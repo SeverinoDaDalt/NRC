@@ -1,11 +1,14 @@
 {
   "name": "nrc",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node ui/server.js",
-    "test": "node --test"
+    "start": "node engine/runner.js",
+    "test": "node --test tests/*.test.js rules/defense/game_rules/*.test.js rules/no-defense/game_rules/*.test.js"
   },
-  "engines": { "node": ">=20" }
+  "files": ["engine/", "rules/", "sdk/", "docs/BOT_API.md", "README.md"],
+  "engines": {
+    "node": ">=20"
+  }
 }

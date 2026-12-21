@@ -1,20 +1,18 @@
 # NRC
 
-A custom chess variant with simultaneous turns. Standard chess is the baseline;
-additional rules define how simultaneous moves interact.
+NRC is a simultaneous chess variant with **defense** and **no-defense** modes.
+Both players submit privately and each round resolves together. Capturing the
+opposing king wins. Threefold repetition ends the game in a draw.
 
-First, support player-versus-player games across two laptops. Later, develop and
-optimize a bot for the variant.
+With Node.js 20 or later, query the headless engine from the repository root:
 
-## Structure
+```sh
+printf '%s\n' '{"id":1,"op":"profiles"}' | ./run.sh
+npm test
+```
 
-- `game_rules/` — Game state, move validation, and simultaneous-turn resolution.
-- `ui/` — Player interface and network play between two laptops.
-- `bot/` — Bot move selection and future optimization.
+The runner reads one JSON request per line and returns one JSON response per
+line. See the [bot API](docs/BOT_API.md) for the bot interfaces and wire protocol.
 
-Currently: local play and two-player games on the same Wi-Fi/LAN.
-The bot module is planned.
-
-Run `./run.sh` on the host (Node.js 20+). Open [localhost:8000](http://localhost:8000)
-and create a room. On the second computer, open the network URL printed by the
-host and join with the room code. Keep the host running while playing.
+Python bots require Python 3.10 or later. [NRC-BOTS](https://github.com/SeverinoDaDalt/NRC-BOTS)
+has starter bots and a local match runner. [Play NRC online](https://inmynd.duckdns.org/nrc/).

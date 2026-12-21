@@ -2,3 +2,12 @@ node_modules/
 __pycache__/
 .DS_Store
 *.log
+bot/data/
+
+# Local-only compatibility paths; the core repo owns no host or trainer.
+/bot
+/deploy
+
+/.local/
+.env
+.env.*

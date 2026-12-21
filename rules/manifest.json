@@ -1,0 +1,10 @@
+{
+  "defense": {
+    "fingerprint": "bca41710af57eaf27b9883536f60a14a70acd44ffc945547944ce80a332641fa",
+    "version": "bef-aft-defense-v5"
+  },
+  "no-defense": {
+    "fingerprint": "dea6a5aa34372ff525df3c9d7d8642d132277232b779162de7edcd42aa7c4420",
+    "version": "bef-aft-no-defense-v1"
+  }
+}
